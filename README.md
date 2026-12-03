@@ -31,6 +31,23 @@ pytest -q
 
 See [protocol specification](docs/protocol-v0.1.md) and [threat model](docs/threat-model.md).
 
+## QERI Value Proof Engine — experimental v0.1
+
+**More Intelligence. Better Quality. Lower Cost. Prove It.**
+
+The value engine evaluates synthetic AI and healthcare comparisons using three mandatory gates: higher success rate, lower fully loaded cost per unit, and no increase in observed adverse-event rate. Signed receipts bind the inputs and computed outcomes; the value verifier checks a pinned signer key and recomputes the predicate.
+
+- [Value proof specification](docs/value-proof-v0.1.md)
+- [Benchmark example](examples/value_benchmark.py)
+- [Value engine](qeri/value.py)
+- [Automated tests](tests/test_value.py)
+
+```bash
+python examples/value_benchmark.py
+```
+
+These examples do not demonstrate actual AI superiority, healthcare savings, causal benefit, statistical significance, quantum computation, or zero-knowledge proofs. Real-world source validation and safety evaluation remain necessary.
+
 ## Roadmap
 
 1. Versioned receipts and identity/policy bindings.
